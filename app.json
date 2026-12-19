@@ -1,0 +1,65 @@
+{
+  "configVersion": "v2",
+  "app": {
+    "appId": 27033,
+    "appName": "PipAI",
+    "appType": "watchface",
+    "version": {
+      "code": 1,
+      "name": "1.0"
+    },
+    "vender": "zepp",
+    "description": "Retro-futuristic wasteland watchface",
+    "icon": "icon.png"
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "1.0.0",
+      "target": "1.0.1",
+      "minVersion": "1.0.0"
+    }
+  },
+  "targets": {
+    "466x466-amazfit-gtr-4": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "editable": 0,
+          "lockscreen": 0
+        }
+      },
+      "platforms": [
+        {
+          "name": "Berlin",
+          "deviceSource": 7930112,
+          "chip": "NXP"
+        },
+        {
+          "name": "BerlinW",
+          "deviceSource": 7930113,
+          "chip": "NXP"
+        },
+        {
+          "name": "Amazfit GTR 4",
+          "deviceSource": 7864576,
+          "chip": "NXP"
+        },
+        {
+          "name": "Amazfit GTR 4",
+          "deviceSource": 7864577,
+          "chip": "NXP"
+        }
+      ],
+      "designWidth": 466
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "PipAI"
+    }
+  },
+  "defaultLanguage": "en-US",
+  "debug": false
+}
